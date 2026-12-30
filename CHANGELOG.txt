@@ -1,0 +1,37 @@
+v0.15 (30/12/2026)
+- Port CAT : modifiable en tapant le numéro seulement (ni flèches, ni molette).
+- Voyants F-1 / F-2 : par défaut, seule la case « LED » de Hold down est cochée.
+
+v0.14 (30/12/2026)
+- Modes d'emploi : reprendre l'adresse et le port affichés par Thetis ; que faire si des tirets remplacent la fréquence.
+
+v0.13 (30/12/2026)
+- Nouveau nom : « RC-28 pour Thetis » / « RC-28 for Thetis » ; programme RC-28_Thetis.exe.
+
+v0.12 (30/12/2026)
+- Choix de la langue à l'installation : installeur, application et mode d'emploi.
+
+v0.11 (30/12/2026)
+- Français et anglais britannique ; choix dans les Options (au départ : langue de Windows).
+- Installeur bilingue ; README-EN.txt ajouté.
+- Licence GNU GPL v3, mentions (Qt / PySide6, Icom), code source joint.
+- LISEZMOI : réglage détaillé de Thetis.
+
+v0.8
+- Icone F5NZY RC28 dans la barre des taches (a la place de celle de Python).
+
+v0.7 (28/12/2026)
+- VFO dessine qui suit le RC-28.
+- F-1 / F-2 affiches, temoin orange quand la premiere fonction est active (non cliquables).
+
+v0.6 (28/12/2026)
+- Modules compiles en code machine (Cython) et lanceur F5NZY_RC28.exe ; aucune fonction changee.
+
+v0.5 (28/12/2026)
+- Auto TS High comme Icom : x2 (au lieu de x5) quand le pas est de 5 kHz ou plus.
+
+v0.4 (28/12/2026)
+- Options présentées comme chez Icom : Dial Sensitivity, Auto TS, F-1/F-2 (Push, Hold down, LED), TRANSMIT.
+- Fonctions de F-1/F-2 : noms et ordre d'Icom, limités à ce que Thetis commande.
+- TS Function, TS Up/Down, 1Hz ; TRANSMIT en « Push to toggle » au choix.
+- TUNE limité à 3 minutes et coupé si le RC-28 est débranché.

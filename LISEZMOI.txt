@@ -1,0 +1,71 @@
+﻿RC-28 pour Thetis v0.15
+=======================
+
+Le RC-28 d'Icom pilote Thetis sur ce PC.
+
+Réglage de Thetis (à faire une fois)
+  1. Ouvrir Thetis, puis Setup.
+  2. Choisir l'onglet « Serial/Network/Midi CAT », puis le sous-onglet « Network ».
+  3. Repérer le cadre « TCP/IP CAT Server ».
+  4. Noter l'adresse et le port affichés (souvent 127.0.0.1:13013).
+  5. Cocher « TCP/IP CAT Server Running ».
+  6. Valider par Apply, puis OK.
+
+Réglage de RC-28 pour Thetis
+  Options (roue en haut à droite), cadre Thetis : « Adresse » et
+  « Port CAT TCP ». Saisir exactement ceux affichés par Thetis (étape 4).
+  Valeurs d'origine de l'application : 127.0.0.1 et 13013.
+
+  Des tirets à la place de la fréquence ? L'application ne joint pas Thetis :
+  vérifier que « TCP/IP CAT Server Running » est coché, puis que l'adresse et
+  le port sont les mêmes des deux côtés.
+
+Avant de lancer
+  1. Fermer RS-BA1 (sinon les deux programmes réagissent au RC-28).
+  2. Brancher le RC-28.
+  3. Lancer Thetis, puis « RC-28 pour Thetis » depuis le bureau.
+
+Vérification
+  Le voyant LINK du RC-28 doit s'allumer. Tourner le VFO : la fréquence doit
+  changer dans Thetis.
+
+Si LINK reste éteint
+  - Vérifier que la case « TCP/IP CAT Server Running » est toujours cochée.
+  - Vérifier que les deux ports sont identiques.
+  - Fermer puis relancer RC-28 pour Thetis.
+
+Langue
+  Choisie à l'installation ; modifiable ensuite dans les Options (Langue).
+
+Commandes (au départ)
+  VFO       accorde le VFO choisi
+  F1        appui court : TS Fonction (10 Hz ou le pas choisi) ; appui long : SPLIT
+  F2        appui court : VFO A / B ; appui long (0,6 s) : APF
+  TRANSMIT  émission tant que la touche est enfoncée (ou « Push to toggle »),
+            3 minutes au plus ; même limite pour TUNE
+  Voyants   F1 / F2 : une fonction cochée « LED » est active ; LINK : Thetis joint
+
+Bouton TRANSMIT à l'écran : même réglage et même limite que celui du RC-28 ;
+son témoin est rouge en émission.
+
+Fenêtre : le VFO dessiné suit celui du RC-28 ; F-1 / F-2 s'allument en orange
+quand leur première fonction (appui court) est active.
+
+Options (roue en haut à droite), présentées comme chez Icom
+  Dial Sensitivity : de 500 Hz (Low) à 5 kHz (High) par tour au pas de 10 Hz.
+  Auto TS : accélère quand on tourne vite (Low x2 ; High x5, mais x2 à partir d'un pas de 5 kHz).
+  F-1 / F-2 : fonction en appui court (Push) et long (Hold down).
+  Pas de TS Fonction : de 1 Hz à 10 kHz ; TS Up / Down sautent les pas décochés
+  sous « Pas à utiliser ». À 1 Hz, Auto TS n'accélère pas.
+  NOTCH (NOTCH1) commande le notch automatique (ANF) de Thetis.
+  0 Beat : dans Thetis, AVG doit être activé sur le panorama.
+
+Attention : si l'ordinateur ou le programme se bloque pendant une émission,
+repassez en réception depuis Thetis.
+
+Désinstaller : Paramètres de Windows, Applications, RC-28 pour Thetis.
+
+Licence
+  GNU GPL version 3, (C) 2026 Steph Collas (F5NZY) : voir NOTICE.txt et
+  LICENSE.txt. Le code source est dans source\source.zip.
+  Application indépendante, non affiliée à Icom.

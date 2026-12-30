@@ -1,0 +1,54 @@
+RC-28 pour Thetis / RC-28 for Thetis
+Copyright (C) 2026 Steph Collas (F5NZY)
+
+================================ FRANÇAIS ================================
+
+Logiciel libre sous licence GNU GPL version 3 (seulement), voir LICENSE.txt.
+Il est fourni SANS AUCUNE GARANTIE, y compris pour l'émission.
+Le code source accompagne l'application (dossier « source », source.zip).
+
+Conditions supplémentaires (article 7 de la GPLv3) :
+  b) la mention « Original author: Steph Collas (F5NZY) » doit être conservée
+     dans le code source et dans les mentions légales ;
+  c) toute version modifiée doit être signalée comme différente de l'originale
+     et ne doit pas être présentée comme la version officielle. La version
+     officielle de RC-28 pour Thetis est celle publiée par F5NZY.
+
+Application indépendante : elle n'est ni affiliée à Icom Inc., ni approuvée
+par elle. « Icom » et « RC-28 » sont des noms d'Icom Inc.
+
+Composants tiers :
+  - Qt 6 et PySide6 / Shiboken6 6.12.1, (C) The Qt Company Ltd., sous licence
+    GNU LGPL version 3 (LGPL-3.0.txt, complétant LICENSE.txt). Leurs fichiers
+    (python\Lib\site-packages) peuvent être remplacés par une version modifiée.
+    Code source :
+      https://download.qt.io/official_releases/QtForPython/
+      https://download.qt.io/official_releases/qt/
+    Composants inclus dans Qt : https://doc.qt.io/qt-6/licenses-used-in-qt.html
+  - Python 3.13, licence PSF (python\LICENSE.txt).
+
+================================ ENGLISH =================================
+
+Free software under the GNU GPL version 3 (only), see LICENSE.txt.
+It comes with ABSOLUTELY NO WARRANTY, transmitting included.
+The source code is supplied with the application ("source" folder, source.zip).
+
+Additional terms (section 7 of the GPLv3):
+  b) the attribution "Original author: Steph Collas (F5NZY)" must be preserved
+     in the source code and in the legal notices;
+  c) modified versions must be marked as different from the original and must
+     not be presented as the official version. The official RC-28 for Thetis is the
+     one published by F5NZY.
+
+Independent application: not affiliated with or endorsed by Icom Inc.
+"Icom" and "RC-28" are names of Icom Inc.
+
+Third-party components:
+  - Qt 6 and PySide6 / Shiboken6 6.12.1, (C) The Qt Company Ltd., under the
+    GNU LGPL version 3 (LGPL-3.0.txt, supplementing LICENSE.txt). Their files
+    (python\Lib\site-packages) may be replaced with a modified version.
+    Source code:
+      https://download.qt.io/official_releases/QtForPython/
+      https://download.qt.io/official_releases/qt/
+    Components inside Qt: https://doc.qt.io/qt-6/licenses-used-in-qt.html
+  - Python 3.13, PSF licence (python\LICENSE.txt).
